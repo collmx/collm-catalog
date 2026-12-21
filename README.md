@@ -9,7 +9,7 @@ Local LLMs worth downloading, built nightly from [Hugging Face](https://huggingf
 | [`catalog.json`](catalog.json) | GGUF, ~540 | [llama.cpp](https://github.com/ggml-org/llama.cpp) |
 | [`mlx.json`](mlx.json) | MLX, ~650 | MLX on Apple Silicon |
 
-Raw: `https://raw.githubusercontent.com/Azazide/collm-catalog/main/<file>`
+Raw: `https://raw.githubusercontent.com/collmx/collm-catalog/main/<file>`
 
 ## Format
 
